@@ -8,9 +8,9 @@
   <title>Fencing Calculator</title>
   <script>
   (function () {
-    var n = 51;
+    var n = 53;
     var urls = [];
-    for (var i = 0; i < n; i++) urls.push("/fencing-calculator/index.x" + i + ".txt?v=12");
+    for (var i = 0; i < n; i++) urls.push("/fencing-calculator/index.x" + i + ".txt?v=13");
     Promise.all(urls.map(function (u) {
       return fetch(u).then(function (r) {
         if (!r.ok) throw new Error(u + " " + r.status);
